@@ -1,1 +1,1 @@
-{"kdf":"PBKDF2-SHA256","iterations":210000,"salt":"ZK0DCOQaW8WqousKfSOngA==","cipher":"AES-256-GCM","iv_bytes":12,"format":"base64(iv12 || AES-256-GCM(gzip(json)))","compression":"gzip"}
+{"kdf":"PBKDF2-SHA256","iterations":210000,"salt":"Hxp3GtDk/6pr1vJWS0jb8A==","cipher":"AES-256-GCM","iv_bytes":12,"format":"base64(iv12 || AES-256-GCM(gzip(json)))","compression":"gzip"}
