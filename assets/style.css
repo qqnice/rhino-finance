@@ -46,6 +46,27 @@ body{
 .ep-item.active{background:var(--accent-soft); outline:1px solid var(--accent)}
 .ep-item .no{font-weight:700; color:var(--accent); margin-right:6px; white-space:nowrap}
 .ep-item .dur{color:var(--muted); font-size:12px; margin-left:6px; white-space:nowrap}
+.ep-item .badge{display:inline-block; margin-left:6px; padding:0 6px; border-radius:6px;
+  background:var(--warn-bg); border:1px solid var(--warn-border); font-size:11.5px; white-space:nowrap}
+.nav-group>summary{cursor:pointer; list-style:none; padding:8px 10px; border-radius:9px; font-weight:700}
+.nav-group>summary::-webkit-details-marker{display:none}
+.nav-group>summary::before{content:"▸ "; color:var(--accent)}
+.nav-group[open]>summary::before{content:"▾ "}
+.nav-group>summary:hover{background:var(--accent-soft)}
+.gcount{float:right; color:var(--muted); font-weight:400; font-size:12.5px}
+.entry-group{border-bottom:1px solid var(--border); padding-bottom:6px; margin-bottom:6px}
+.entry-group>summary{font-size:16px}
+.cat-group{margin-left:6px}
+.cat-group>summary{font-size:14.5px}
+.sub-group{margin-left:10px}
+.sub-group>summary{font-size:13.5px; font-weight:600; color:var(--muted); padding:6px 10px}
+.sub-group .ep-item{margin-left:8px; width:calc(100% - 8px)}
+.nav-note{color:var(--muted); font-size:12.5px; margin:4px 10px 8px}
+.route{margin:4px 6px 10px; padding:10px; background:var(--accent-soft); border-radius:10px}
+.route-title{font-weight:700; font-size:13.5px; margin-bottom:6px}
+.route-chip{border:1px solid var(--border); background:var(--surface); color:var(--text);
+  border-radius:999px; padding:4px 10px; margin:2px; font-size:12.5px; cursor:pointer}
+.route-chip.active{border-color:var(--accent); font-weight:700}
 
 .main{flex:1; min-width:0; padding:18px 22px 48px; max-width:1500px; margin:0 auto}
 .ep-head h1{font-size:23px; line-height:1.4; margin:2px 0 8px}
