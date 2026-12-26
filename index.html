@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>视野环球财经 會員節目｜逐字稿・摘要・線上聽</title>
+<meta name="description" content="视野环球财经會員節目第 1–314 期：線上聽音檔，旁邊看整篇逐字稿與繁體中文摘要。">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div id="loginGate" class="login-gate">
+  <form id="loginForm" class="login-card">
+    <h1>视野环球财经 會員節目</h1>
+    <p>第 1–314 期逐字稿・摘要・線上聽。請輸入帳號與密碼進入。</p>
+    <label>帳號<input id="loginUser" type="text" autocomplete="username" required></label>
+    <label>密碼<input id="loginPass" type="password" autocomplete="current-password" required></label>
+    <button type="submit" id="loginBtn">登入</button>
+    <p id="loginError" class="login-error" role="alert"></p>
+  </form>
+</div>
+<div id="appRoot" hidden>
+<header class="topbar">
+  <button id="menuBtn" class="menu-btn" aria-label="開關集數清單">☰</button>
+  <div class="brand">视野环球财经 <span>會員節目第 1–314 期</span></div>
+  <div class="top-note">逐字稿未經人工校對，數字引用前請核對原音檔</div>
+</header>
+
+<div class="layout">
+  <aside id="sidebar" class="sidebar">
+    <div class="searchbox">
+      <input id="search" type="search" placeholder="搜尋期數或標題，例如 314、估值、ETF" autocomplete="off">
+      <div id="count" class="count"></div>
+    </div>
+    <nav id="epList" class="ep-list" aria-label="集數清單"></nav>
+  </aside>
+
+  <main class="main">
+    <div class="ep-head">
+      <h1 id="epTitle">載入中…</h1>
+      <div class="ep-meta">
+        <span id="epMeta"></span>
+        <span class="spacer"></span>
+        <button id="prevBtn" type="button">← 上一集</button>
+        <button id="nextBtn" type="button">下一集 →</button>
+      </div>
+    </div>
+
+    <section class="player-wrap" aria-label="線上播放">
+      <iframe id="player" title="音檔播放器" allow="autoplay" allowfullscreen
+              referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <p class="player-hint">音檔由 Google Drive 串流播放（即時聽、非下載）。</p>
+    </section>
+
+    <div class="tabs" role="tablist">
+      <button id="tabSummary" role="tab" class="active" type="button">摘要</button>
+      <button id="tabTranscript" role="tab" type="button">逐字稿</button>
+    </div>
+
+    <div class="panels">
+      <section id="summaryPanel" class="panel" aria-label="摘要">
+        <h2 class="panel-title">摘要</h2>
+        <div id="summary" class="md"></div>
+      </section>
+      <section id="transcriptPanel" class="panel" aria-label="逐字稿">
+        <h2 class="panel-title">逐字稿</h2>
+        <p class="warn">逐字稿由自動語音轉錄產生，未經人工校對；專有名詞、數字與英文代號可能有誤，引用前請核對原音檔。</p>
+        <div id="transcript"></div>
+      </section>
+    </div>
+  </main>
+</div>
+</div>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
