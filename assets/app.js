@@ -79,6 +79,15 @@ async function loadEpisode(ep) {
   $("player").src = d.drive_id
     ? `https://drive.google.com/file/d/${encodeURIComponent(d.drive_id)}/preview`
     : "about:blank";
+  const rec = INDEX.find((r) => r.ep === ep);
+  const yt = $("ytLink");
+  if (rec && rec.youtube_id) {
+    yt.href = `https://www.youtube.com/watch?v=${encodeURIComponent(rec.youtube_id)}`;
+    yt.hidden = false;
+  } else {
+    yt.removeAttribute("href");
+    yt.hidden = true;
+  }
   $("summary").innerHTML = d.summary_html;
   $("transcript").innerHTML = d.segments.map((s) =>
     `<div class="seg"><div class="ts">${esc(s.t)}</div><p>${esc(s.x)}</p></div>`).join("");
